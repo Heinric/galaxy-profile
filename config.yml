@@ -4,12 +4,12 @@ username: heinric
 
 profile:
   name: "Albano Nebula"
-  tagline: "Software Engineer | Platform Engineer | Distributed Systems | Cloud Security"
+  tagline: "Software Engineer | AI Engineering | Distributed Systems | Security by Design"
   company: "Noalab"
   location: "Florianópolis, Brazil"
   bio: |
-    I design scalable backend systems with Go and cloud-native architectures.
-    Focused on distributed systems, search platforms, and security-driven engineering.
+    I design scalable backend systems in Go and Python on cloud-native architectures,
+    and build LLM agents and RAG pipelines with evals, guardrails and human approval.
   philosophy: '"Build simple. Scale smart. Secure by design."'
 
 social:
@@ -27,70 +27,93 @@ galaxy_arms:
       - "Rust"
       - "TypeScript"
       - "Microservices"
+      - "Kafka"
       - "Serverless"
 
   - name: "Cloud"
     color: "axon_amber"
     items:
       - "AWS"
+      - "Azure"
       - "GCP"
       - "Kubernetes"
-      - "Mesh"
+      - "FinOps"
 
   - name: "DevOps"
     color: "dendrite_violet"
     items:
       - "CI/CD"
       - "Terraform"
+      - "Helm"
+      - "DevSecOps"
       - "Observability"
-      - "Workflows"
 
   - name: "Security"
     color: "quantum_blue"
     items:
-      - "API"
+      - "OWASP"
+      - "AppSec"
+      - "LLM Guardrails"
       - "Identity"
-      - "Governance"
-      - "Threat"
+      - "Threat Modeling"
+
+  - name: "AI"
+    color: "plasma_pink"
+    items:
+      - "LangGraph"
+      - "LangChain"
+      - "RAG"
+      - "pgvector"
+      - "MCP"
+      - "Evals"
+      - "Bedrock"
 
 projects:
-  - repo: "Heinric/platform"
+  - repo: "Heinric/payment-dispute-agent"
+    arm: 4
+    description: "LangGraph dispute agent with evals and approval."
+
+  - repo: "Heinric/review-insights-agent"
+    arm: 4
+    description: "Review insights with RAG, pgvector and MCP."
+
+  - repo: "Heinric/kafka-llm-pipeline"
+    arm: 0
+    description: "Kafka stream with Go, Python and LLM batches."
+
+  - repo: "Heinric/llm-guardrails"
+    arm: 3
+    description: "LLM guardrails tested on OWASP LLM Top 10."
+
+  - repo: "Heinric/owasp-top10-api"
+    arm: 3
+    description: "API with a tested control per OWASP Top 10."
+
+  - repo: "Heinric/finops-rightsizing"
+    arm: 1
+    description: "Multi-cloud rightsizing with LLM explanations."
+
+  - repo: "Heinric/platform-lab"
     arm: 2
-    description: "Scalable event-driven platform built with Go, AWS and Kubernetes."
+    description: "Multi-cloud lab with Terraform and Helm."
 
   - repo: "Heinric/blog_os"
     arm: 0
-    description: "Writing an OS in Rust from scratch, following the phil-opp series."
-
-  - repo: "Heinric/developer-roadmap"
-    arm: 0
-    description: "Interactive roadmaps and guides to help developers grow in their careers."
-
-  - repo: "Heinric/microservices-dotnet6"
-    arm: 2
-    description: "Microservices reference implementation with .NET and Docker."
-
-  - repo: "Heinric/clone-tabnews"
-    arm: 2
-    description: "Community platform inspired by TabNews."
-
-  - repo: "Heinric/dubbing"
-    arm: 2
-    description: "Audio processing and automation experiments."
+    description: "Writing an OS in Rust from scratch."
 
   - repo: "Heinric/galaxy-profile"
     arm: 2
-    description: "Custom SVG engine for dynamic GitHub profile visualization."
+    description: "SVG engine behind this GitHub profile."
 
 about:
   focus_areas:
+    - "AI Agents & RAG"
     - "Distributed Systems"
-    - "Search Platforms"
     - "Event-Driven Architecture"
-    - "Security-First Engineering"
+    - "Security by Design"
   tech_highlights:
-    - "AWS EKS · Lambda · SQS · S3 · EC2"
-    - "Kubernetes · Airflow · Elasticsearch · OpenSearch"
+    - "LangGraph · LangChain · RAG · pgvector · MCP · Evals"
+    - "AWS · Kubernetes · Terraform · Airflow · OpenSearch"
 
 theme:
   void: "#080c14"
@@ -100,6 +123,7 @@ theme:
   dendrite_violet: "#a78bfa"
   axon_amber: "#ffb020"
   quantum_blue: "#3b82f6"
+  plasma_pink: "#f472b6"
   text_bright: "#f1f5f9"
   text_dim: "#94a3b8"
   text_faint: "#64748b"
@@ -120,8 +144,8 @@ languages:
     - "Makefile"
   max_display: 8
   manual:
-    Go: 45
-    TypeScript: 25
-    Python: 15
-    Rust: 8
-    JavaScript: 7
+    Python: 40
+    Go: 30
+    TypeScript: 15
+    JavaScript: 8
+    Rust: 7
