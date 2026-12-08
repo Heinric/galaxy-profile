@@ -503,11 +503,11 @@
     <circle cx="195.1" cy="124.9" r="4" fill="#f472b6" filter="url(#star-glow-4)">
       <animate attributeName="opacity" values="0.6;1;0.6" dur="4s" begin="3.2s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="195.1" cy="124.9" r="4" fill="#f472b6" filter="url(#star-glow-4)">
-      <animate attributeName="opacity" values="0.6;1;0.6" dur="4s" begin="3.2s" repeatCount="indefinite"/>
-    </circle>
     <circle cx="464.1" cy="86.5" r="4" fill="#00d4ff" filter="url(#star-glow-0)">
       <animate attributeName="opacity" values="0.6;1;0.6" dur="4s" begin="0.0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="243.1" cy="204.1" r="4" fill="#3b82f6" filter="url(#star-glow-3)">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="4s" begin="2.4000000000000004s" repeatCount="indefinite"/>
     </circle>
 
   <!-- 10. Orbital rings -->
