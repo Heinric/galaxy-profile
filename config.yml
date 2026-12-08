@@ -69,10 +69,6 @@ galaxy_arms:
       - "Bedrock"
 
 projects:
-  - repo: "Heinric/payment-dispute-agent"
-    arm: 4
-    description: "LangGraph dispute agent with evals and approval."
-
   - repo: "Heinric/review-insights-agent"
     arm: 4
     description: "Review insights with RAG, pgvector and MCP."
